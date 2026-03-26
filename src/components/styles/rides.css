@@ -1,0 +1,72 @@
+/* Rider Page Styles */
+.ride-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+.map-placeholder {
+  width: 100%;
+  margin-bottom: var(--spacing-lg);
+}
+
+.ride-status {
+  padding: var(--spacing-lg);
+}
+
+.ride-status p {
+  margin: var(--spacing-md) 0;
+  color: var(--color-text);
+}
+
+.driver-list {
+  margin: var(--spacing-lg) 0;
+  padding: var(--spacing-lg);
+  background-color: var(--color-bg-secondary);
+  border-radius: var(--radius-md);
+}
+
+.driver-list h3 {
+  margin: 0 0 var(--spacing-md) 0;
+}
+
+.driver-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-md);
+  background-color: var(--color-bg);
+  border-radius: var(--radius-md);
+  margin-bottom: var(--spacing-sm);
+  border: 1px solid var(--color-border);
+}
+
+.driver-info {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.driver-name {
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.driver-rating {
+  background-color: var(--color-bg-secondary);
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-radius: var(--radius-md);
+  font-size: 12px;
+}
+
+.driver-distance {
+  color: var(--color-text-secondary);
+  font-size: 12px;
+}
+
+.ride-actions {
+  margin-top: var(--spacing-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
